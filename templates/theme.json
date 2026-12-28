@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "defaultTheme": "apple-minimal",
+  "themes": {
+    "ai-futuristic": {
+      "name": "AI Futuristic",
+      "file": "ai-futuristic.json"
+    },
+    "apple-minimal": {
+      "name": "Apple-inspired Minimal",
+      "file": "apple-minimal.json"
+    },
+    "google-gradient": {
+      "name": "Google-inspired Gradient",
+      "file": "google-gradient.json"
+    },
+    "luxury-premium": {
+      "name": "Luxury Premium",
+      "file": "luxury-premium.json"
+    },
+    "samsung-futuristic": {
+      "name": "Futuristic Glass",
+      "file": "samsung-futuristic.json"
+    },
+    "tesla-industrial": {
+      "name": "Industrial Cinematic",
+      "file": "tesla-industrial.json"
+    }
+  }
+}
