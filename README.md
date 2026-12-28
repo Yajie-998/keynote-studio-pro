@@ -1,5 +1,8 @@
 # KEYNOTE STUDIO PRO
 跨平台通用 Agent Skill + Remotion / PptxGenJS 双引擎发布会演示工程。
+该程序由然哥频道制作发布，欢迎您跟我交流沟通 让我们用AI把工作变得更加高效高质！
+邮箱：646541215@qq.com
+公众号：rangewalk
 
 ## 核心原则
 - 动态演示优先：Remotion 负责动画、镜头、音频、视频与最终 MP4。
